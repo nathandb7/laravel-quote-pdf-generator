@@ -4,7 +4,7 @@ A simple and modern Laravel starter for creating professional quotes and exporti
 
 Perfect for freelancers, agencies, technicians, electricians and small businesses that need a clean quote management workflow.
 
-Created by Nathan de Barros.
+Created by [Nathan de Barros](https://nathandebarros.com/).
 
 ## Screenshots
 
@@ -151,6 +151,10 @@ The default `phpunit.xml` uses in-memory SQLite. If your local PHP does not have
 ## Contributing
 
 Pull requests are welcome. Keep the starter simple, readable and useful for real client projects.
+
+## Author
+
+Built by [Nathan de Barros](https://nathandebarros.com/).
 
 ## License
 
